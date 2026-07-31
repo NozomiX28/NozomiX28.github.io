@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>摄影盲盒价目表</title>
+    <title>摄影盲盒 & 人设卡价目表</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -49,6 +49,7 @@
     <main class="flex-grow flex items-center justify-center p-4 md:p-12 lg:p-16">
         <div class="w-full max-w-5xl bg-white dark:bg-black border border-black/10 dark:border-white/10 transition-all duration-300 rounded-none shadow-xl overflow-hidden">
             
+            <!-- 顶部状态栏 -->
             <div class="bg-studioGray dark:bg-zinc-900 border-b border-charcoal/5 dark:border-white/5 px-6 py-3 flex justify-between items-center text-xs tracking-wider">
                 <span class="font-mono font-bold text-kleinBlue flex items-center gap-2">
                     <span class="inline-block w-2 h-2 bg-kleinBlue"></span>
@@ -58,77 +59,114 @@
             </div>
 
             <div class="p-6 md:p-12 lg:p-16">
+                <!-- 页头大标题 -->
                 <header class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end pb-8">
                     <div class="md:col-span-8">
-                        <p class="text-xs font-mono font-extrabold text-kleinBlue tracking-[0.2em] uppercase mb-2">01 / GPOSE SERVICE</p>
+                        <p class="text-xs font-mono font-extrabold text-kleinBlue tracking-[0.2em] uppercase mb-2">GPOSE SERVICE</p>
                         <h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter uppercase leading-[0.95] text-charcoal dark:text-white">
-                            PHOTO<br>BOXES
+                            PHOTO<br>STUDIO
                         </h1>
                     </div>
                     <div class="md:col-span-4 text-left md:text-right">
                         <div class="inline-block border-l-4 border-kleinBlue pl-4 md:border-l-0 md:pl-0 md:border-r-4 md:pr-4 text-left">
                             <span class="text-2xl font-extrabold tracking-tight block">价目表</span>
-                            <span class="text-xs text-gray-400 dark:text-zinc-400 font-mono tracking-wider block mt-1">摄影盲盒介绍 & 收费准则</span>
+                            <span class="text-xs text-gray-400 dark:text-zinc-400 font-mono tracking-wider block mt-1">摄影业务介绍 & 收费准则</span>
                         </div>
                     </div>
                 </header>
 
                 <div class="grid-line w-full mb-10"></div>
+                <!-- 价格调整与老客福利公告 -->
+                <div class="mb-10 bg-studioGray dark:bg-zinc-900 border-l-4 border-kleinBlue p-6">
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-xs font-mono font-extrabold text-kleinBlue tracking-widest uppercase">ANNOUNCEMENT // 2026.07.31</span>
+                        <span class="bg-kleinBlue/10 text-kleinBlue text-[10px] font-mono px-1.5 py-0.5 font-bold">NOTICE</span>
+                    </div>
+                    <h3 class="text-base font-bold text-charcoal dark:text-white mb-2">关于服务价格调整与老顾客回馈说明</h3>
+                    <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed mb-1">
+                        因创作精力与工作量调整，即日起对摄影业务价格进行微调，以保障每一份作品的交付品质。非常感谢大家长久以来的信任与喜爱！
+                    </p>
+                    <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed">
+                        <strong class="text-kleinBlue font-bold">【老客福利】</strong> 凡在 2026 年 7 月 31 日前曾合作过的老顾客，自即日起的<strong class="text-charcoal dark:text-white font-bold">首次约单均可享受 8 折优惠</strong>。期待未来继续合作！
+                    </p>
+                </div>
 
+                <!-- 核心业务 1：摄影盲盒 -->
                 <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
                     <div class="lg:col-span-4 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-mono font-bold text-kleinBlue tracking-wider block mb-2">SERVICE TYPE</span>
+                            <span class="text-xs font-mono font-bold text-kleinBlue tracking-wider block mb-2">SERVICE TYPE A</span>
                             <h2 class="text-3xl font-extrabold tracking-tight mb-4 text-charcoal dark:text-white">摄影盲盒</h2>
                             <p class="text-sm text-gray-500 dark:text-zinc-400 leading-relaxed max-w-sm">
-                                无特殊情况均为4K直出，具有一定随机性
+                                抓拍与氛围感构图，无特殊情况均为 4K 直出，具有一定随机性。
                             </p>
                         </div>
-                        <div class="mt-8 lg:mt-0">
-                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold">
+                        <div class="mt-8 lg:mt-0 space-y-2">
+                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold w-full">
                                 <span class="w-1.5 h-1.5 bg-kleinBlue"></span>
-                                OUTPUT: 每套大于五张
+                                OUTPUT: 每组出图 ≥ 8张 (4K)
                             </div>
-                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold mt-2">
+                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold w-full">
                                <span class="w-1.5 h-1.5 bg-kleinBlue animate-pulse"></span>
                                QUEUE: 目前排单 空闲
                             </div>
                         </div>
                     </div>
 
-                    <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <div class="border-2 border-charcoal dark:border-zinc-700 p-8 flex flex-col justify-between hover:bg-kleinBlue hover:text-white hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('10r')">
+                    <!-- 盲盒价格卡片三连 -->
+                    <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <!-- 单人一套 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between hover:bg-kleinBlue hover:text-white hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('25r')">
                             <div>
-                                <div class="flex justify-between items-start mb-6">
-                                    <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">PLAN_A</span>
+                                <div class="flex justify-between items-start mb-4">
+                                    <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">SOLO_A</span>
                                     <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">01 SET</span>
                                 </div>
-                                <h3 class="text-lg font-bold mb-1">一套幻化</h3>
+                                <h3 class="text-base font-bold mb-1">单人 · 一套幻化</h3>
                                 <p class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/80 transition-colors">轻量体验</p>
                             </div>
-                            <div class="mt-12 flex items-baseline gap-1">
-                                <span class="text-6xl font-black tracking-tighter leading-none">10</span>
-                                <span class="text-xl font-bold font-mono">RMB</span>
-                                <span class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-2">/ 一套</span>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none">25</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 一套</span>
                             </div>
                         </div>
 
-                        <div class="border-2 border-charcoal dark:border-zinc-700 p-8 flex flex-col justify-between bg-charcoal text-white dark:bg-zinc-900 hover:bg-kleinBlue hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('35r')">
+                        <!-- 单人四套 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between bg-charcoal text-white dark:bg-zinc-900 hover:bg-kleinBlue hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('80r')">
                             <div>
-                                <div class="flex justify-between items-start mb-6">
-                                    <div class="flex items-center gap-2">
-                                        <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">PLAN_B</span>
-                                        <span class="bg-kleinBlue text-[9px] font-mono text-white px-1.5 py-0.5 font-bold uppercase">SALE</span>
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">SOLO_B</span>
                                     </div>
                                     <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">04 SETS</span>
                                 </div>
-                                <h3 class="text-lg font-bold mb-1">四套幻化套餐</h3>
+                                <h3 class="text-base font-bold mb-1">单人 · 四套幻化</h3>
                                 <p class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/80 transition-colors">多维呈现</p>
                             </div>
-                            <div class="mt-12 flex items-baseline gap-1">
-                                <span class="text-6xl font-black tracking-tighter leading-none text-kleinBlue group-hover:text-white transition-colors">35</span>
-                                <span class="text-xl font-bold font-mono">RMB</span>
-                                <span class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-2">/ 四套</span>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none text-kleinBlue group-hover:text-white transition-colors">80</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 四套</span>
+                            </div>
+                        </div>
+
+                        <!-- 双人一组 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between hover:bg-kleinBlue hover:text-white hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('30r')">
+                            <div>
+                                <div class="flex justify-between items-start mb-4">
+                                    <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">DOUBLE_A</span>
+                                    <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">01 SET</span>
+                                </div>
+                                <h3 class="text-base font-bold mb-1">双人摄影 · 一组</h3>
+                                <p class="text-[11px] text-kleinBlue group-hover:text-white font-bold transition-colors">
+                                    *暂时仅接合作过客人
+                                </p>
+                            </div>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none">30</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 一组</span>
                             </div>
                         </div>
                     </div>
@@ -136,6 +174,88 @@
 
                 <div class="grid-line w-full mb-10"></div>
 
+                <!-- 核心业务 2：人设卡拍摄（新增业务） -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+                    <div class="lg:col-span-4 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-mono font-bold text-kleinBlue tracking-wider block mb-2">SERVICE TYPE B</span>
+                            <h2 class="text-3xl font-extrabold tracking-tight mb-4 text-charcoal dark:text-white">人设卡拍摄</h2>
+                            <p class="text-sm text-gray-500 dark:text-zinc-400 leading-relaxed max-w-sm">
+                                专为后续约稿设计的角色展示卡，具体例图请私聊获取。                            </p>
+                        </div>
+                        <div class="mt-8 lg:mt-0">
+                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold w-full">
+                                <span class="w-1.5 h-1.5 bg-kleinBlue"></span>
+                                PURPOSE: 约稿辅助 / 角色资料卡
+                            </div>
+                            <div class="inline-flex items-center gap-2 bg-studioGray dark:bg-zinc-900 py-2 px-3 text-xs font-mono font-bold w-full mt-2">
+    <span class="w-1.5 h-1.5 bg-kleinBlue"></span>
+    <span class="text-gray-500 dark:text-zinc-400">DISCOUNT:</span>
+    <span>四视图类可 <strong class="text-kleinBlue font-extrabold">+15RMB</strong> 加购一套摄影盲盒</span>
+</div>
+                        </div>
+                    </div>
+
+                    <!-- 人设卡价格卡片 -->
+                    <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <!-- 单立绘 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between hover:bg-kleinBlue hover:text-white hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('5r')">
+                            <div>
+                                <div class="flex justify-between items-start mb-4">
+                                    <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">CARD_01</span>
+                                    <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">BASIC</span>
+                                </div>
+                                <h3 class="text-base font-bold mb-1">单立绘人设卡</h3>
+                                <p class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/80 transition-colors">基础展示</p>
+                            </div>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none">5</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 张</span>
+                            </div>
+                        </div>
+
+                        <!-- 四视图 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between hover:bg-kleinBlue hover:text-white hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('20r')">
+                            <div>
+                                <div class="flex justify-between items-start mb-4">
+                                    <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">CARD_02</span>
+                                    <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">FULL_VIEW</span>
+                                </div>
+                                <h3 class="text-base font-bold mb-1">四视图人设卡</h3>
+                                <p class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/80 transition-colors">全方位设定</p>
+                            </div>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none">20</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 张</span>
+                            </div>
+                        </div>
+
+                        <!-- 四视图+拆分 -->
+                        <div class="border-2 border-charcoal dark:border-zinc-700 p-6 flex flex-col justify-between bg-charcoal text-white dark:bg-zinc-900 hover:bg-kleinBlue hover:border-kleinBlue dark:hover:border-kleinBlue transition-all duration-300 group cursor-pointer" onclick="selectPlan('25r-card')">
+                            <div>
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="text-xs font-mono font-bold tracking-widest text-kleinBlue group-hover:text-white transition-colors">CARD_03</span>
+                                        </div>
+                                    <span class="text-xs font-mono text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors">COMPLETE</span>
+                                </div>
+                                <h3 class="text-base font-bold mb-1">四视图 + 装备拆分</h3>
+                                <p class="text-xs text-gray-400 dark:text-zinc-500 group-hover:text-white/80 transition-colors">极致精细度</p>
+                            </div>
+                            <div class="mt-8 flex items-baseline gap-1">
+                                <span class="text-5xl font-black tracking-tighter leading-none text-kleinBlue group-hover:text-white transition-colors">25</span>
+                                <span class="text-lg font-bold font-mono">RMB</span>
+                                <span class="text-[10px] text-gray-400 dark:text-zinc-500 group-hover:text-white/60 transition-colors ml-1">/ 张</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="grid-line w-full mb-10"></div>
+
+                <!-- 注意事项区域 -->
                 <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
                     <div class="lg:col-span-4">
                         <span class="text-xs font-mono font-bold text-kleinBlue tracking-wider block mb-2">REGULATIONS</span>
@@ -190,7 +310,7 @@
                             </div>
                         </div>
 
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 pb-2">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 border-b border-gray-100 dark:border-zinc-800/60 pb-6">
                             <div class="md:col-span-1 text-xs font-mono font-extrabold text-kleinBlue">03</div>
                             <div class="md:col-span-11">
                                 <h4 class="text-base font-bold mb-2">关于现代日常风风格限制</h4>
@@ -199,21 +319,19 @@
                                 </p>
                             </div>
                         </div>
-                <!-- 先在条款 03 后面加这根线，保持瑞士风格的完美网格分割 -->
-                    <div class="border-b border-gray-100 dark:border-zinc-800/60 pb-6 w-full"></div>
-<!-- 全新的 04 条款：金币稿相关说明 -->
-                       <div class="grid grid-cols-1 md:grid-cols-12 gap-2 pt-6 pb-2">
-                       <div class="md:col-span-1 text-xs font-mono font-extrabold text-kleinBlue">04</div>
-                       <div class="md:col-span-11">
-                         <h4 class="text-base font-bold mb-2">关于金币稿与糖稿的说明</h4>
-                         <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed mb-2">
-                             金币稿与糖稿在出图质量上没有任何区别，我对待每一份稿件均保持同样的严谨态度。
-                         </p>
-                         <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed">
-                        但请注意：<strong class="font-bold text-kleinBlue">金币稿仅在速写店渠道少量开单</strong>。如需了解详情或蹲点预约，请加入店群：<span class="font-mono font-bold text-charcoal dark:text-white bg-studioGray dark:bg-zinc-900 px-1.5 py-0.5">873859149</span>。
-                      </p>
-                   </div>
-               </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-2 pb-2">
+                            <div class="md:col-span-1 text-xs font-mono font-extrabold text-kleinBlue">04</div>
+                            <div class="md:col-span-11">
+                                <h4 class="text-base font-bold mb-2">关于金币稿与糖稿的说明</h4>
+                                <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed mb-2">
+                                    金币稿与糖稿在出图质量上没有任何区别，我对待每一份稿件均保持同样的严谨态度。
+                                </p>
+                                <p class="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed">
+                                    但请注意：<strong class="font-bold text-kleinBlue">金币稿仅在速写店渠道少量开单</strong>。如感兴趣请加入店群：<span class="font-mono font-bold text-charcoal dark:text-white bg-studioGray dark:bg-zinc-900 px-1.5 py-0.5">873859149</span>。
+                                </p>
+                            </div>
+                        </div>
                         
                     </div>
                 </section>
